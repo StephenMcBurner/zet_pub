@@ -1,10 +1,10 @@
 {
   "version": "v0.1.1",
   "notes": "My Release Notes",
-  "pub_date": "2026-12-08T19:25:57Z",
+  "pub_date": "2026-12-08T19:05:57Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSDFBMmVncjE1cDlFdXNEeEpTeDZkc3RZK3lSaW0vU0ZwcmcwM0x5YWRjM2NjNmVGSEdJU3NDRzZDK2RlZmtTb0o3bTFnOC92TmtDVUl1eHZSVHRHOFU0R1lLMStGK1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYxMjk4CWZpbGU6WkVUXzAuMS4xX3g2NC1zZXR1cC5leGUKOHFHVUZzWUQrZkRBNytlYlVhZFl0cVJ0d2VyVVNZS3VrSk9MMnZYblpqNGp4V2JBRkR1ZXE0NkNCekFpYkxrSUpncFhacnd5M3orZk1TYmNhc0V6RGc9PQo=",
       "url": "https://github.com/StephenMcBurner/ZET_PUB/releases/download/v0.1.1/"
     }
   }
