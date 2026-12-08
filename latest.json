@@ -1,0 +1,11 @@
+{
+  "version": "v0.1.1",
+  "notes": "My Release Notes",
+  "pub_date": "2026-12-08T19:25:57Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "",
+      "url": "https://github.com/StephenMcBurner/ZET_PUB/releases/download/v0.1.1/"
+    }
+  }
+}
